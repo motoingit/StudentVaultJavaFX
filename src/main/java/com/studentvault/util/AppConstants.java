@@ -1,3 +1,6 @@
+//! AppConstants.java — DATA_ROOT + all derived paths ✅
+
+
 package com.studentvault.util;
 
 import java.nio.file.Path;

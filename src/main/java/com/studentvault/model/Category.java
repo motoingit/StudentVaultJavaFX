@@ -1,3 +1,5 @@
+//! Category.java — Plain model for category/folder with parent-child support - Category model + ItemType enum ✅
+
 package com.studentvault.model;
 
 import java.time.LocalDateTime;

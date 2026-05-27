@@ -5,6 +5,7 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 
 # Logs
+log/
 *.log
 
 # OS files

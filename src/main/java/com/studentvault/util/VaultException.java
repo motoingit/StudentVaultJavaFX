@@ -1,3 +1,5 @@
+//! VaultException.java — Domain exception wrapper ✅
+
 package com.studentvault.util;
 
 /**

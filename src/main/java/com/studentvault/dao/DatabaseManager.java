@@ -1,3 +1,5 @@
+//! DatabaseManager.java — handles opening/closing DB connection + schema ✅
+
 package com.studentvault.dao;
 
 import com.studentvault.util.AppConstants;

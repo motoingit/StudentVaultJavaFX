@@ -1,3 +1,5 @@
+//! Item model (factory methods, relative filePath) ✅
+
 package com.studentvault.model;
 
 import java.time.LocalDateTime;
