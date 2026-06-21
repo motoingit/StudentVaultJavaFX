@@ -1,0 +1,32 @@
+cd e:\xGarageX\jaFX\student-vault
+.\run.ps1
+or
+mvn javafx:run (if mavne is global)
+
+----------------------------------------
+
+cd "E:\xGarage\jaFX"
+
+javac --module-path "C:\compilersDevlopement\.jar\javafx-sdk-25.0.3\lib" --add-modules javafx.controls,javafx.fxml,javafx.graphics src\Main.java
+
+java --module-path "C:\compilersDevlopement\.jar\javafx-sdk-25.0.3\lib" --add-modules javafx.controls,javafx.fxml,javafx.graphics -cp src Main
+
+-------------------------------------------
+
+echo "# StudentVaultJavaFX" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/motoingit/StudentVaultJavaFX.git
+git push -u origin main
+
+
+
+
+git init
+git add .
+git commit -m "Initial project setup"
+git branch -M dev
+git remote add origin https://github.com/motoingit/StudentVaultJavaFX.git
+git push -u origin dev
